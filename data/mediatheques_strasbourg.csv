@@ -1,0 +1,9 @@
+id,nom,adresse,code_postal,quartier,telephone,email,site_web,latitude,longitude
+1,Médiathèque André Malraux,1 Presqu'île André Malraux,67000,Neudorf,03 88 45 10 10,,https://www.mediatheques.strasbourg.eu/,48.5744,7.7595
+2,Médiathèque Olympe de Gouges,3 rue Kuhn,67000,Centre-Ville,03 68 98 51 41,,https://www.mediatheques.strasbourg.eu/,48.5812,7.7390
+3,Médiathèque Cronenbourg,56 rue du Rieth,67200,Cronenbourg,03 88 26 85 54,,https://www.mediatheques.strasbourg.eu/,48.5950,7.7220
+4,Médiathèque Elsau,10 rue Watteau,67000,Elsau,03 88 29 09 26,,https://www.mediatheques.strasbourg.eu/,48.5650,7.7200
+5,Médiathèque de la Meinau,1 rue de Bourgogne,67100,Meinau,03 88 40 12 79,,https://www.mediatheques.strasbourg.eu/,48.5560,7.7500
+6,Médiathèque de Hautepierre,8 avenue Tolstoï,67200,Hautepierre,03 88 27 65 48,,https://www.mediatheques.strasbourg.eu/,48.5950,7.7050
+7,Médiathèque de Neuhof,4 impasse Kiefer,67100,Neuhof,03 88 79 97 95,,https://www.mediatheques.strasbourg.eu/,48.5480,7.7600
+8,Médiathèque Neudorf,1 place du Marché Neudorf,67000,Neudorf,03 68 98 51 81,,https://www.mediatheques.strasbourg.eu/,48.5680,7.7620
